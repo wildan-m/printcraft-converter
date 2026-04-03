@@ -1,0 +1,29 @@
+{
+  "id": "poster",
+  "name": "Poster",
+  "description": "Standard screen-printed poster sizes",
+  "printZones": {
+    "full": {
+      "width": 457,
+      "height": 610,
+      "offsetX": 0,
+      "offsetY": 0,
+      "unit": "mm"
+    },
+    "fullLarge": {
+      "width": 610,
+      "height": 914,
+      "offsetX": 0,
+      "offsetY": 0,
+      "unit": "mm"
+    }
+  },
+  "dpiRequirement": 300,
+  "minimumLineWeight": 0.2,
+  "maximumPathNodes": 25000,
+  "supportedColors": "spot",
+  "maxColors": 8,
+  "bleedMargin": 6,
+  "fileFormats": ["svg"],
+  "notes": "Paper substrate allows finer detail than fabric. Registration tolerance 0.15mm."
+}

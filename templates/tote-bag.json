@@ -1,0 +1,29 @@
+{
+  "id": "tote-bag",
+  "name": "Tote Bag",
+  "description": "Standard cotton tote bag print area",
+  "printZones": {
+    "front": {
+      "width": 254,
+      "height": 305,
+      "offsetX": 0,
+      "offsetY": 0,
+      "unit": "mm"
+    },
+    "back": {
+      "width": 254,
+      "height": 305,
+      "offsetX": 0,
+      "offsetY": 0,
+      "unit": "mm"
+    }
+  },
+  "dpiRequirement": 300,
+  "minimumLineWeight": 0.35,
+  "maximumPathNodes": 12000,
+  "supportedColors": "spot",
+  "maxColors": 4,
+  "bleedMargin": 5,
+  "fileFormats": ["svg"],
+  "notes": "Cotton weave limits fine detail. Minimum positive/negative space 0.5mm."
+}

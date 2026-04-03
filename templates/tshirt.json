@@ -1,0 +1,43 @@
+{
+  "id": "tshirt",
+  "name": "T-Shirt",
+  "description": "Standard front/back t-shirt print area",
+  "printZones": {
+    "front": {
+      "width": 305,
+      "height": 406,
+      "offsetX": 0,
+      "offsetY": 0,
+      "unit": "mm"
+    },
+    "back": {
+      "width": 305,
+      "height": 406,
+      "offsetX": 0,
+      "offsetY": 0,
+      "unit": "mm"
+    },
+    "leftSleeve": {
+      "width": 102,
+      "height": 102,
+      "offsetX": 0,
+      "offsetY": 0,
+      "unit": "mm"
+    },
+    "rightSleeve": {
+      "width": 102,
+      "height": 102,
+      "offsetX": 0,
+      "offsetY": 0,
+      "unit": "mm"
+    }
+  },
+  "dpiRequirement": 300,
+  "minimumLineWeight": 0.25,
+  "maximumPathNodes": 15000,
+  "supportedColors": "spot",
+  "maxColors": 6,
+  "bleedMargin": 3,
+  "fileFormats": ["svg"],
+  "notes": "Halftones require minimum 45 LPI. Trap width 0.2mm for multi-color separations."
+}
